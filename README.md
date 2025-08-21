@@ -28,7 +28,6 @@
 
 ### 📈 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=antoniette&show_icons=true&theme=radical](https://streak-stats.demolab.com?user=rhozelly&theme=dark&exclude_days=Sun%2CSat)" />
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=rhozelly&theme=dark&exclude_days=Sun%2CSat" alt="GitHub Streak" /></a>
 </p>
 
